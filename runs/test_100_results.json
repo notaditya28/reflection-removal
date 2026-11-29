@@ -1,0 +1,26 @@
+{
+ "runs/residual_unet/best.pt": {
+  "mode": "residual",
+  "epoch": 75,
+  "psnr": 27.492516174316407,
+  "ssim": 0.9505888205766678,
+  "psnr_input": 26.28579963684082,
+  "ssim_input": 0.9404115378856659
+ },
+ "runs/residual_unet_v2/best.pt": {
+  "mode": "residual",
+  "epoch": 55,
+  "psnr": 27.29478609085083,
+  "ssim": 0.9482568883895874,
+  "psnr_input": 26.28579963684082,
+  "ssim_input": 0.9404115378856659
+ },
+ "runs/direct_unet/best.pt": {
+  "mode": "direct",
+  "epoch": 75,
+  "psnr": 26.393772659301757,
+  "ssim": 0.9329661512374878,
+  "psnr_input": 26.28579963684082,
+  "ssim_input": 0.9404115378856659
+ }
+}

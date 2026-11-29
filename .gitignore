@@ -1,0 +1,20 @@
+# environment / local tooling
+.venv/
+__pycache__/
+.claude/
+
+# dataset (OpenRR-1k is gated, CC BY-NC-SA 4.0 - download it yourself, see README)
+data/
+*.zip
+
+# third-party code - clone it yourself, see README
+RDNet/
+OpenRR-1k/
+
+# model weights and dataset-derived images
+*.pt
+*.pth
+*.ckpt
+runs/**/*.png
+runs/**/*.jpg
+runs/gallery/

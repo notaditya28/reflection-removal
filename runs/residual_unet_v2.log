@@ -1,0 +1,95 @@
+device=cuda  train pairs=800  val pairs=100
+loaded images in 26s
+params: 8.49M  mode=residual
+[epoch 0] val PSNR 26.47 SSIM 0.9456 | input-as-output PSNR 26.47 SSIM 0.9456
+[epoch 1] loss 0.1543  (70s)
+[epoch 2] loss 0.1521  (103s)
+[epoch 3] loss 0.1514  (107s)
+[epoch 4] loss 0.1484  (103s)
+[epoch 5] loss 0.1486  (110s)  val PSNR 26.83 SSIM 0.9489  *saved*
+[epoch 6] loss 0.1462  (117s)
+[epoch 7] loss 0.1443  (128s)
+[epoch 8] loss 0.1446  (130s)
+[epoch 9] loss 0.1427  (75s)
+[epoch 10] loss 0.1422  (72s)  val PSNR 26.45 SSIM 0.9486
+[epoch 11] loss 0.1399  (69s)
+[epoch 12] loss 0.1416  (71s)
+[epoch 13] loss 0.1388  (78s)
+[epoch 14] loss 0.1387  (57s)
+[epoch 15] loss 0.1384  (55s)  val PSNR 26.37 SSIM 0.9486
+[epoch 16] loss 0.1358  (55s)
+[epoch 17] loss 0.1349  (55s)
+[epoch 18] loss 0.1338  (55s)
+[epoch 19] loss 0.1310  (55s)
+[epoch 20] loss 0.1310  (55s)  val PSNR 26.73 SSIM 0.9493
+[epoch 21] loss 0.1324  (54s)
+[epoch 22] loss 0.1257  (54s)
+[epoch 23] loss 0.1267  (55s)
+[epoch 24] loss 0.1225  (59s)
+[epoch 25] loss 0.1270  (58s)  val PSNR 26.39 SSIM 0.9482
+[epoch 26] loss 0.1211  (58s)
+[epoch 27] loss 0.1204  (58s)
+[epoch 28] loss 0.1177  (58s)
+[epoch 29] loss 0.1182  (58s)
+[epoch 30] loss 0.1159  (58s)  val PSNR 26.61 SSIM 0.9493
+[epoch 31] loss 0.1175  (58s)
+[epoch 32] loss 0.1153  (58s)
+[epoch 33] loss 0.1124  (60s)
+[epoch 34] loss 0.1125  (58s)
+[epoch 35] loss 0.1139  (58s)  val PSNR 26.56 SSIM 0.9499
+[epoch 36] loss 0.1105  (57s)
+[epoch 37] loss 0.1090  (58s)
+[epoch 38] loss 0.1084  (58s)
+[epoch 39] loss 0.1098  (58s)
+[epoch 40] loss 0.1092  (58s)  val PSNR 26.90 SSIM 0.9502  *saved*
+[epoch 41] loss 0.1071  (58s)
+[epoch 42] loss 0.1051  (57s)
+[epoch 43] loss 0.1057  (57s)
+[epoch 44] loss 0.1052  (55s)
+[epoch 45] loss 0.1028  (54s)  val PSNR 26.96 SSIM 0.9497  *saved*
+[epoch 46] loss 0.1034  (53s)
+[epoch 47] loss 0.1034  (54s)
+[epoch 48] loss 0.1014  (54s)
+[epoch 49] loss 0.1010  (54s)
+[epoch 50] loss 0.0992  (54s)  val PSNR 27.17 SSIM 0.9512  *saved*
+[epoch 51] loss 0.0997  (54s)
+[epoch 52] loss 0.0988  (55s)
+[epoch 53] loss 0.0978  (56s)
+[epoch 54] loss 0.0968  (58s)
+[epoch 55] loss 0.0968  (58s)  val PSNR 27.21 SSIM 0.9513  *saved*
+[epoch 56] loss 0.0954  (58s)
+[epoch 57] loss 0.0958  (58s)
+[epoch 58] loss 0.0950  (58s)
+[epoch 59] loss 0.0937  (58s)
+[epoch 60] loss 0.0937  (58s)  val PSNR 27.03 SSIM 0.9503
+[epoch 61] loss 0.0940  (54s)
+[epoch 62] loss 0.0927  (54s)
+[epoch 63] loss 0.0925  (54s)
+[epoch 64] loss 0.0920  (61s)
+[epoch 65] loss 0.0913  (59s)  val PSNR 27.05 SSIM 0.9507
+[epoch 66] loss 0.0907  (54s)
+[epoch 67] loss 0.0904  (54s)
+[epoch 68] loss 0.0901  (54s)
+[epoch 69] loss 0.0907  (54s)
+[epoch 70] loss 0.0897  (54s)  val PSNR 26.93 SSIM 0.9496
+[epoch 71] loss 0.0892  (54s)
+[epoch 72] loss 0.0886  (54s)
+[epoch 73] loss 0.0891  (54s)
+[epoch 74] loss 0.0885  (55s)
+[epoch 75] loss 0.0876  (55s)  val PSNR 26.98 SSIM 0.9494
+[epoch 76] loss 0.0877  (55s)
+[epoch 77] loss 0.0878  (54s)
+[epoch 78] loss 0.0880  (54s)
+[epoch 79] loss 0.0875  (55s)
+[epoch 80] loss 0.0872  (55s)  val PSNR 27.14 SSIM 0.9503
+[epoch 81] loss 0.0874  (54s)
+[epoch 82] loss 0.0876  (54s)
+[epoch 83] loss 0.0870  (54s)
+[epoch 84] loss 0.0868  (54s)
+[epoch 85] loss 0.0873  (55s)  val PSNR 27.07 SSIM 0.9499
+[epoch 86] loss 0.0869  (54s)
+[epoch 87] loss 0.0873  (55s)
+[epoch 88] loss 0.0871  (55s)
+[epoch 89] loss 0.0872  (55s)
+[epoch 90] loss 0.0868  (55s)  val PSNR 27.12 SSIM 0.9502
+done. best val PSNR 27.21. samples (input | correction | output | GT) in runs\residual_unet_v2\samples

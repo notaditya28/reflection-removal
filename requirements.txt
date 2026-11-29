@@ -1,0 +1,7 @@
+# PyTorch with CUDA: install from the PyTorch index matching your driver, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+torch>=2.4
+numpy
+pillow
+# only for evaluating the OpenRR-1k RDNet+RRNet baseline (openrr_eval.py, make_gallery.py)
+timm
