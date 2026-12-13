@@ -7,6 +7,10 @@ Single-image reflection removal on the [OpenRR-1k / NTIRE 2025 SIRR](https://hug
 - a **residual U-Net that predicts a correction** that is added to the input (`output = input + correction`), in two versions,
 - the dataset authors' pretrained **RDNet+RRNet** (reflection detection → reflection removal) as a reference.
 
+**Trained U-Net weights:** [blackhog28/reflection-removal-unet](https://huggingface.co/blackhog28/reflection-removal-unet)
+on Hugging Face (v1, v2 and direct), with an `inference.py` that cleans a single photo. Non-commercial use only
+(CC BY-NC-SA 4.0, same as the dataset).
+
 ## Results (test set, 100 unseen images, scored at max 768 px)
 
 | Model | Params | PSNR (dB) | SSIM | Reflection error removed (mean / median) | Images improved / worse |
